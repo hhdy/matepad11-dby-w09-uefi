@@ -1,0 +1,11 @@
+﻿*.dmp
+*.log
+*.bak
+*.tmp
+backup_*.img
+.gh_token
+id_ed25519*
+id_rsa*
+*.pem
+*.pfx
+*.p12
