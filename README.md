@@ -1,4 +1,4 @@
-# 华为 MatePad 11 2021（DBY-W09 / SM8250）UEFI
+﻿# 华为 MatePad 11 2021（DBY-W09 / SM8250）UEFI
 
 本仓库收录华为 MatePad 11 2021（`DBY-W09`，高通骁龙 865 / SM8250 Kona，12 GB RAM，`NT36523` 2560×1600 @ 120 Hz）运行 **Windows 11 ARM64** 的最新实机验证 UEFI 镜像与 `Sec` 区域手术级补丁脚本。
 
@@ -28,7 +28,8 @@
 - [`Project-Silicium/Mu-Silicium`](https://github.com/Project-Silicium/Mu-Silicium) 与 [`Project-Silicium/Guides`](https://github.com/Project-Silicium/Guides)
 - [`edk2-porting/edk2-msm`](https://github.com/edk2-porting/edk2-msm)、[`0xSelenicDove/edk2-msm-munch`](https://github.com/0xSelenicDove/edk2-msm-munch)
 - [`Project-Aloha/mu_aloha_platforms`](https://github.com/Project-Aloha/mu_aloha_platforms)
-- `WQSQW/uefi_dby_w09`、`WQSQW/UniXNU-dby_w09`
+- [`WQSQW/uefi-dby_w09`](https://github.com/WQSQW/uefi-dby_w09) — **本 UEFI 修改自该仓库**
+- [`WQSQW/UniXNU-dby_w09`](https://github.com/WQSQW/UniXNU-dby_w09)
 
 ## 安全提醒
 
